@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gajula Nikhil | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <div class="logo">Nikhil</div>
+            <nav class="nav" id="nav">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#resume" class="nav-link">Resume</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="mode-toggle" id="modeToggle" aria-label="Toggle dark mode">
+                    <span class="toggle-icon"></span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-content" data-reveal>
+                <div class="hero-text">
+                    <p class="intro">Hi, I'm</p>
+                    <h1 class="title">Gajula Nikhil</h1>
+                    <h2 class="subtitle"><span id="typing"></span></h2>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn primary" data-ripple>View Projects</a>
+                        <a href="#contact" class="btn secondary" data-ripple>Contact Me</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/nikhil07g" aria-label="GitHub" target="_blank" rel="noopener" class="social-link" data-ripple>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.8-1.4-3.8-1.4-.5-1.1-1.2-1.5-1.2-1.5-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 .1.4 2.1 2.8 1.5.1-.8.4-1.4.7-1.7-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.2 11.2 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.7.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.3.7 1 .7 2v2.9c0 .3.2.7.8.6A10.6 10.6 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/gajula-nikhil-3675a0397/" aria-label="LinkedIn" target="_blank" rel="noopener" class="social-link" data-ripple>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.4c0-1.3 0-3-1.83-3-1.84 0-2.12 1.4-2.12 2.9v5.5H9.38V9.6h3.42v1.5h.05c.48-.9 1.63-1.83 3.35-1.83 3.58 0 4.25 2.35 4.25 5.4v5.78ZM6.21 8.11a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14Zm-1.78 12.34h3.56V9.6H4.43v10.85ZM21.77 2.23H2.23A2.22 2.22 0 0 0 0 4.44v15.12a2.23 2.23 0 0 0 2.23 2.22h19.54A2.23 2.23 0 0 0 24 19.56V4.44a2.23 2.23 0 0 0-2.23-2.21Z"/></svg>
+                        </a>
+                        <a href="mailto:gajulanikhil3@gmail.com" aria-label="Email" class="social-link" data-ripple>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.4 4h19.2c.77 0 1.4.63 1.4 1.4v13.2c0 .77-.63 1.4-1.4 1.4H2.4A1.4 1.4 0 0 1 1 18.6V5.4C1 4.63 1.63 4 2.4 4Zm9.6 7.73L3.8 6.54v11.05h16.4V6.55l-8.2 5.18Zm0-2.18L20.2 5.4H3.8l8.2 4.15Z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual" data-reveal>
+                    <div class="profile-glass">
+                        <div class="profile-photo">
+                            <img src="assets/profile.jpg" alt="Gajula Nikhil portrait">
+                        </div>
+                        <div class="glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container section-heading" data-reveal>
+                <h2>About Me</h2>
+                <p>Computer Science Engineering student exploring intelligent systems, human-centric safety solutions, and expressive web experiences.</p>
+            </div>
+            <div class="container about-content" data-reveal>
+                <div class="about-card glass">
+                    <div class="about-photo" role="img" aria-label="CSE student visual"></div>
+                    <div class="about-text">
+                        <h3>Hello there!</h3>
+                        <p>I’m a second-year B.Tech CSE student at KL University, Hyderabad, driven by curiosity for AI, data-powered insights, and immersive web interfaces. I enjoy translating real-world problems into engaging, intelligent solutions.</p>
+                        <ul class="about-details">
+                            <li><strong>Education:</strong> B.Tech in Computer Science and Engineering</li>
+                            <li><strong>College:</strong> KL University, Hyderabad</li>
+                            <li><strong>Interests:</strong> AI, Road Safety Systems, Machine Learning, Website Development</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills" id="skills">
+            <div class="container section-heading" data-reveal>
+                <h2>Skills</h2>
+                <p>Balanced mix of algorithms, data-driven thinking, and front-end craftsmanship.</p>
+            </div>
+            <div class="container skills-grid" data-reveal>
+                <div class="skill-category glass">
+                    <h3>Programming</h3>
+                    <div class="skill" data-skill="92">
+                        <span>C</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 92"></div></div>
+                    </div>
+                    <div class="skill" data-skill="88">
+                        <span>Java</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 88"></div></div>
+                    </div>
+                    <div class="skill" data-skill="95">
+                        <span>Python</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 95"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3>Databases</h3>
+                    <div class="skill" data-skill="85">
+                        <span>MySQL</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 85"></div></div>
+                    </div>
+                    <div class="skill" data-skill="78">
+                        <span>MongoDB</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 78"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3>Tools</h3>
+                    <div class="skill" data-skill="90">
+                        <span>Git</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 90"></div></div>
+                    </div>
+                    <div class="skill" data-skill="90">
+                        <span>GitHub</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 90"></div></div>
+                    </div>
+                    <div class="skill" data-skill="94">
+                        <span>VS Code</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 94"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3>Web Development</h3>
+                    <div class="skill" data-skill="96">
+                        <span>HTML</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 96"></div></div>
+                    </div>
+                    <div class="skill" data-skill="92">
+                        <span>CSS</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 92"></div></div>
+                    </div>
+                    <div class="skill" data-skill="88">
+                        <span>JavaScript</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 88"></div></div>
+                    </div>
+                    <div class="skill" data-skill="84">
+                        <span>React</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 84"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3>Core Concepts</h3>
+                    <div class="skill" data-skill="89">
+                        <span>Data Structures</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 89"></div></div>
+                    </div>
+                    <div class="skill" data-skill="87">
+                        <span>OOPs</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 87"></div></div>
+                    </div>
+                    <div class="skill" data-skill="83">
+                        <span>DBMS</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 83"></div></div>
+                    </div>
+                    <div class="skill" data-skill="80">
+                        <span>Operating Systems</span>
+                        <div class="progress"><div class="progress-bar" style="--value: 80"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="experience" data-reveal>
+            <div class="container section-heading">
+                <h2>Virtual Internships</h2>
+                <p>Hands-on remote sprints translating academic learning into production-ready thinking.</p>
+            </div>
+            <div class="container timeline">
+                <article class="timeline-card glass">
+                    <div class="timeline-meta">
+                        <span class="timeline-role">AI-ML Virtual Intern</span>
+                        <span class="timeline-duration">Google for Developers · Jul 2025 – Sep 2025</span>
+                    </div>
+                    <ul>
+                        <li>Completed a 10-week track on foundational machine learning workflows.</li>
+                        <li>Explored supervised and unsupervised learning for safety analytics.</li>
+                        <li>Implemented Python-based ML models and evaluation pipelines.</li>
+                    </ul>
+                </article>
+                <article class="timeline-card glass">
+                    <div class="timeline-meta">
+                        <span class="timeline-role">Data Science Master Virtual Intern</span>
+                        <span class="timeline-duration">Altair (EduSkills) · Oct 2025 – Dec 2025</span>
+                    </div>
+                    <ul>
+                        <li>Delivered end-to-end preprocessing, cleaning, and visualization deliverables.</li>
+                        <li>Derived insights from real datasets using Python data stacks.</li>
+                        <li>Documented analytics workflows mirroring industry project cadence.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="certifications" data-reveal>
+            <div class="container section-heading">
+                <h2>Certifications</h2>
+                <p>Milestones that reinforce an automation-first approach to intelligent solutions.</p>
+            </div>
+            <div class="container cert-grid">
+                <article class="cert-card glass">
+                    <h3>Advanced Automation Professional</h3>
+                    <p>Automation Anywhere · Dec 2025</p>
+                </article>
+                <article class="cert-card glass">
+                    <h3>AI-ML Virtual Internship Certification</h3>
+                    <p>Google for Developers</p>
+                </article>
+                <article class="cert-card glass">
+                    <h3>Data Science Master Virtual Internship</h3>
+                    <p>Altair EduSkills</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="achievements" data-reveal>
+            <div class="container section-heading">
+                <h2>Achievements &amp; Activities</h2>
+                <p>Learning in public through coding challenges, hackathons, and community-driven events.</p>
+            </div>
+            <div class="container achievements-grid">
+                <article class="achievement-card glass">
+                    <h3>Coding Profiles</h3>
+                    <ul>
+                        <li>Practicing data structures and algorithms consistently.</li>
+                        <li>Solving challenges across LeetCode and HackerRank.</li>
+                    </ul>
+                </article>
+                <article class="achievement-card glass">
+                    <h3>Community &amp; Events</h3>
+                    <ul>
+                        <li>Participated in hackathons and technical competitions.</li>
+                        <li>Active learner in AI, data science, and automation cohorts.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <div class="container section-heading" data-reveal>
+                <h2>Projects</h2>
+                <p>Ideas that blend safety, intelligence, and usable data products.</p>
+            </div>
+            <div class="container project-grid" data-reveal>
+                <article class="project-card glass">
+                    <h3>Road Safety Monitoring Platform</h3>
+                    <p>End-to-end system combining live weather feeds, traffic imagery, and predictive analytics to flag high-risk road segments.</p>
+                    <ul class="tech-list">
+                        <li>Python</li>
+                        <li>TensorFlow</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <a class="btn tertiary" href="https://github.com/nikhil07g/road-aware-ui" target="_blank" rel="noopener" data-ripple>GitHub</a>
+                </article>
+                <article class="project-card glass">
+                    <h3>Event Planner Website</h3>
+                    <p>Full-stack event management workflow with authentication, booking modules, and MySQL-backed schedules for campus teams.</p>
+                    <ul class="tech-list">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <a class="btn tertiary" href="https://github.com/nikhil07g/EventManagementSystem" target="_blank" rel="noopener" data-ripple>GitHub</a>
+                </article>
+                <article class="project-card glass">
+                    <h3>Smart Campus Ecosystem</h3>
+                    <p>Unified campus portal connecting attendance, facility bookings, and alert systems with AI-driven analytics for proactive support.</p>
+                    <ul class="tech-list">
+                        <li>React</li>
+                        <li>Node.js</li>
+                        <li>MongoDB</li>
+                    </ul>
+                    <a class="btn tertiary" href="https://github.com/nikhil07g/Smart-Ecosystem-campus" target="_blank" rel="noopener" data-ripple>GitHub</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="resume" id="resume">
+            <div class="container resume-content glass" data-reveal>
+                <h2>Resume</h2>
+                <p>Explore my journey, academic achievements, and professional experiences in detail.</p>
+                <a href="resume.pdf" class="btn primary" download data-ripple>Download Resume (PDF)</a>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="container section-heading" data-reveal>
+                <h2>Contact</h2>
+                <p>Let’s discuss ideas that merge intelligent automation with real-world impact.</p>
+            </div>
+            <div class="container contact-grid" data-reveal>
+                
+                <div class="contact-info glass">
+                    <h3>Let’s Collaborate</h3>
+                    <p>I’m interested in opportunities, internships, and collaborative projects related to AI, Machine Learning, and web technologies. Feel free to reach out — I’d be happy to discuss ideas and work together.</p>
+                    <ul class="contact-details">
+                        <li><strong>Email:</strong> gajulanikhil3@gmail.com</li>
+                        <li><strong>Location:</strong> Hyderabad, India</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© <span id="year"></span> Gajula Nikhil. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="https://github.com/" target="_blank" rel="noopener" data-ripple>GitHub</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener" data-ripple>LinkedIn</a>
+                <a href="mailto:gajulanikhil3@gmail.com" data-ripple>Email</a>
+            </div>
+        </div>
+        <button class="back-to-top" id="backToTop" aria-label="Back to top" data-ripple>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5 4.5 12l1.4 1.4 4.6-4.6V19h2V8.8l4.6 4.6 1.4-1.4L12 4.5Z"/></svg>
+        </button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
